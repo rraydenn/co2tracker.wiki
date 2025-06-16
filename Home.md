@@ -1,6 +1,6 @@
 # Sujet: site grand public géré par des experts
 Bienvenue sur la page principale du Wiki du projet CO2 Tracker !
-### [Équipe](equipe)
+### [Équipe](Équipe)
 
 ### Prochaines réunions: 
 \
