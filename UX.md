@@ -1,7 +1,5 @@
 ### **Maquette** (début d'idée)
 
-![MIF10](uploads/632d21e532e008ce09c1f63051aad6a9/MIF10.png)
-
 [Lien figma](https://www.figma.com/proto/0xDoyDMSH3t4oQiNEIyn8r/Maquette-1---Draft?node-id=0-1&t=qeNO4TvCkXIaFnPe-1)
 
 ## Objectifs et Cible Utilisateur
